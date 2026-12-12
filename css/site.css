@@ -807,3 +807,8 @@ tbody tr:last-child td {
     animation: none !important;
   }
 }
+
+.site-footer .col a { text-decoration: underline; text-underline-offset: .2em; }
+@media (max-width: 420px) {
+  .display, .section-title, .btn, .measure-row > div { overflow-wrap: anywhere; min-width: 0; }
+}

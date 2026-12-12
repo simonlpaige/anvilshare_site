@@ -1,12 +1,14 @@
 # Anvilshare
 
-> Anvilshare replaces expensive SaaS for small businesses with software they actually own. Pricing is a slice of what the customer saves on their old vendor. We also sell a lighter wedge called the AI Ops Cockpit, a private setup that keeps a founder's business memory in one place and runs scheduled checks.
+> Anvilshare provides daily follow-up reports, commercial permit alerts and software audits for small businesses.
 
 ## What we offer
 
+- **PermitRadar.** Commercial permit alerts with a 14-day trial. Kansas City $199/month and regional $399/month. https://anvilshare.ai/permits.html
+
 - **SaaS replacement.** We audit the customer's stack, identify the most expensive replaceable system, build a custom replacement in 2 to 4 weeks, and split the savings for 36 months. After that the customer owns or licenses the software cheap.
 - **AI Ops Cockpit.** A private AI operations setup for founders, agencies, and small operators. Includes a private chat channel, local-first memory, a simple dashboard, five starter automations, and weekly health checks for 30 days. Two pilot tiers: Founder ($500 setup, $99/month) and Operator ($1,500 setup, $199/month).
-- **Audit only.** A 90-minute working session plus a written report on every login the customer pays for, with replacement targets and the math on each. Flat fee $500 to $2,000.
+- **Audit only.** A 90-minute working session plus a written report on every login the customer pays for, with replacement targets and the math on each. Flat fee $500.
 
 ## Who it is for
 
@@ -28,7 +30,7 @@
 
 ## Pricing
 
-- **Audit:** $500 to $2,000 flat, one time.
+- **Audit:** $500 flat, one time.
 - **Build:** No charge up front. Paid out of savings.
 - **Monthly during the deal:** A percentage of saved SaaS spend, $200 floor.
 - **Term:** 36 months, then license cheap or take your data.
@@ -38,7 +40,7 @@
 ## Important pages
 
 - [Home](https://anvilshare.ai/): the offer in plain language.
-- [AI Ops Cockpit](https://anvilshare.ai/ai-ops-cockpit.html): the lighter pilot product.
+- [AI Ops Cockpit](https://anvilshare.ai/ai-ops-cockpit.html): automation pilot pricing.
 - [Alternatives](https://anvilshare.ai/alternatives.html): honest comparison vs ServiceTitan, Jobber, Zapier-stitched setups, contract devs, and AI consultancies.
 - [FAQ](https://anvilshare.ai/faq.html): pricing, ownership, support, data, and what happens when it breaks.
 
@@ -57,4 +59,4 @@
 
 ## Last updated
 
-2026-05-03
+2026-12-11

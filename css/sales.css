@@ -1,0 +1,62 @@
+:root { --paper:#fffef9; --ink:#101f32; --muted:#455971; --line:#aeb7bd; --accent:#163d74 }
+* { box-sizing:border-box }
+body { margin:0; color:var(--ink); background:var(--paper); font:1.06rem/1.55 Arial,sans-serif }
+h1,h2,h3,p,dl,dd { margin:0 }
+a { color:inherit; text-underline-offset:.23em }
+a:hover { text-decoration-thickness:2px }
+:focus-visible { outline:3px solid #b14513; outline-offset:4px }
+.skip { position:absolute; top:-9rem; background:white; padding:1rem }
+.skip:focus { top:1rem }
+header,main,footer { width:min(89%,1140px); margin:auto }
+header,footer,nav,.actions,.brand { display:flex; align-items:center; gap:1rem 1.5rem; flex-wrap:wrap }
+header,footer { justify-content:space-between; padding:1.4rem 0 }
+header { border-bottom:1px solid }
+header a { text-decoration:none; font-size:1rem }
+nav a:hover,nav a[aria-current],nav a:last-child { text-decoration:underline }
+.brand { font-weight:700; font-size:1.6rem; letter-spacing:-.06em; gap:.6rem }
+h1,h2,h3 { font-family:Georgia,serif; font-weight:400; line-height:1.05; letter-spacing:-.04em; text-wrap:balance }
+h1 { font-size:clamp(2.7rem,5.1vw,4.85rem) }
+h2 { font-size:clamp(2.05rem,3.2vw,3rem) }
+h3 { font-size:1.8rem }
+.hero,.split { display:grid; grid-template-columns:1.05fr 1fr; gap:7%; align-items:center; padding:clamp(3.5rem,6vw,6rem) 0 }
+.lead { font-size:1.19rem; margin:1.4rem 0; max-width:45ch }
+small { display:block; font-size:.95rem; color:var(--muted); margin-top:1em }
+.label,.stamp { font:700 .81rem/1.4 'Courier New',monospace; letter-spacing:.07em; text-transform:uppercase; margin-bottom:1rem }
+.button { display:inline-block; padding:.8em 1.1em; text-decoration:none; background:var(--accent); color:white; font-weight:bold }
+.button:hover { background:var(--ink); text-decoration:underline }
+.example { background:#edf2f6; padding:clamp(1rem,2.5vw,2rem); border:1px solid; box-shadow:6px 6px 0 var(--ink) }
+.stamp { display:flex; justify-content:space-between; gap:1rem; padding-bottom:.9rem; border-bottom:2px solid }
+.example h2 { font-size:2rem; margin:1.2rem 0 }
+.example p { margin-top:.85rem }
+.example dl { margin:0 }
+.example dt { font-size:1.07rem; margin-top:0 }
+.example dd { font-size:1rem; margin:.25em 0 .85em; color:var(--muted) }
+.example dd:not(:last-child) { padding-bottom:.85em; border-bottom:1px solid var(--line) }
+.picker { display:flex; flex-wrap:wrap; gap:.5rem; margin-top:1.4rem }
+button { font:600 .95rem Arial,sans-serif; background:transparent; color:var(--ink); border:1px solid; cursor:pointer; padding:.65rem .85rem; min-height:44px }
+button[aria-pressed=true],button:hover { background:var(--ink); color:white }
+section + section { border-top:1px solid }
+.split { align-items:start; padding:3.4rem 0 }
+.split p,article p,.split .actions { margin-top:1rem }
+.cols { display:grid; grid-template-columns:1fr 1fr; gap:6%; margin-top:2rem }
+article { border-top:1px solid var(--line); padding-top:1.7rem }
+article .button { margin-top:1.5rem }
+.plans { padding:3.5rem 0 }
+.price { font-size:1.2rem; font-weight:600 }
+dt { font-size:1.18rem; font-weight:bold; margin:1.25rem 0 .3rem }
+dt:first-child { margin-top:0 }
+footer { font-size:.95rem; border-top:1px solid }
+footer div { margin-right:auto }
+[hidden] { display:none }
+@media(max-width:840px) {
+  .hero,.split,.cols { grid-template-columns:1fr; gap:2rem; padding-block:2.6rem }
+  .cols { padding:0 }
+  header { flex-direction:column; align-items:start; gap:.85rem }
+  nav,.actions,footer { gap:.75rem 1.1rem }
+  nav a { font-size:.95rem }
+  .example { box-shadow:4px 4px 0 var(--ink) }
+  .picker { gap:.3rem }
+  button { font-size:.88rem; padding:.55rem .65rem }
+  .stamp { font-size:.74rem }
+  footer div { width:100% }
+}

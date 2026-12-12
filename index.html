@@ -1,74 +1,102 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Anvilshare, private AI operations cockpit</title>
-  <meta name="description" content="A private AI operations cockpit for founders and small teams. Memory, scheduled checks, and short messages when something needs a human.">
+  <title>Quote follow-up and daily reports for small teams | Anvilshare</title>
+  <meta name="description" content="Get a daily summary of open estimates, overdue work and website issues. Kansas City-based automation pilots from $500 setup and $99 monthly.">
   <link rel="canonical" href="https://anvilshare.ai/">
-  <meta property="og:title" content="Anvilshare, private AI operations cockpit">
-  <meta property="og:description" content="A private AI operations cockpit for founders and small teams. Memory, scheduled checks, and short messages when something needs a human.">
+  <meta property="og:title" content="Quote follow-up and daily reports for small teams | Anvilshare">
+  <meta property="og:description" content="Get a daily summary of open estimates, overdue work and website issues. Kansas City-based automation pilots from $500 setup and $99 monthly.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://anvilshare.ai/">
-  <meta name="twitter:card" content="summary">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Fraunces:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/sales.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Anvilshare","url":"https://anvilshare.ai/","email":"hello@anvilshare.com","telephone":"+18163160092","parentOrganization":{"@type":"Organization","name":"Groundlayer LLC","url":"https://groundlayer.co/"}}</script>
 </head>
 <body>
-  <a href="#main" class="skip-link">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap">
-      <a href="/" aria-label="anvilshare.ai home">
-        <img src="/assets/logo-primary.svg" alt="anvilshare.ai" class="site-logo" width="320" height="40">
-      </a>
-      <nav class="site-nav" aria-label="Main">
-        <a href="/" aria-current="page">Home</a>
-        <a href="/ai-ops-cockpit.html">Cockpit</a>
-        <a href="/permits.html">PermitRadar</a>
-        <a href="/faq.html">FAQ</a>
-        <a href="/contact.html">Contact</a>
-      </nav>
-    </div>
+  <a href="#main" class="skip">Skip to content</a>
+  <header>
+    <a class="brand" href="/"><img src="/assets/logo-mark.svg" alt="" width="53" height="24">Anvilshare</a>
+    <nav aria-label="Main">
+      <a href="/ai-ops-cockpit.html">Pricing</a>
+      <a href="/permits.html">PermitRadar</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
   </header>
   <main id="main">
     <section class="hero">
-      <div class="wrap">
-        <div class="meta-row"><div class="l"><span>anvilshare.ai</span><span>fig 00 / home</span></div><div class="r"><span>kansas city, mo</span><span>private ops cockpit</span></div></div>
-        <h1 class="display">Replace the shelf.<br><span class="italic">Keep the afternoon.</span></h1>
-        <p class="lede">Anvilshare gives founders and small teams a private AI operations cockpit: memory that stays put, scheduled checks that run without nagging, and short messages when something needs a human.</p>
-        <div class="cta-row"><a class="btn btn-primary" href="/ai-ops-cockpit.html">See the cockpit</a><a class="btn btn-secondary" href="/contact.html">Start a pilot</a></div>
+      <div>
+        <div class="label">Daily reports for small businesses</div>
+        <h1>Which estimates need a call today?</h1>
+        <p class="lead">Anvilshare checks your list of open estimates each morning. You get a short report showing who’s waiting, the last contact and the next call to make.</p>
+        <div class="actions">
+          <a class="button" href="https://groundlayer.co/request/?source=anvilshare&amp;service=pilot">Discuss a pilot →</a>
+          <a href="/ai-ops-cockpit.html">Compare plans</a>
+        </div>
+        <small>From $500 setup + $99/month · <a href="tel:+18163160092">816-316-0092</a></small>
+      </div>
+      <div class="example">
+        <div class="stamp"><span>Sample report</span><span>Monday · 7 AM</span></div>
+        <div aria-live="polite" aria-atomic="true">
+          <div id="quotes">
+            <h2>Two calls due today</h2>
+            <dl>
+              <dt>Oak Street offices · $8,400</dt>
+              <dd>Conference room estimate sent six days ago. Call the facilities lead before Wednesday’s budget meeting.</dd>
+              <dt>Maple Dental · $2,150</dt>
+              <dd>The office manager asked for a revised delivery date on Friday. Confirm the date before calling.</dd>
+            </dl>
+          </div>
+          <div id="jobs" hidden>
+            <h2>Two jobs need attention</h2>
+            <dl>
+              <dt>Library · Installation Wednesday</dt>
+              <dd>The equipment order has no delivery date. Check with the distributor before dispatching the crew.</dd>
+              <dt>West Hall · Training Friday</dt>
+              <dd>Room testing is complete. The customer still needs a copy of the operating guide.</dd>
+            </dl>
+          </div>
+          <div id="website" hidden>
+            <h2>One broken link</h2>
+            <dl>
+              <dt>Request a quote · Page missing</dt>
+              <dd>The link on the services page returned a 404 twice this morning. Check the destination before the next ad runs.</dd>
+              <dt>Home and contact pages · Online</dt>
+              <dd>Both pages loaded on the latest check at 6:55 AM.</dd>
+            </dl>
+          </div>
+        </div>
+        <div class="picker" role="group" aria-label="Choose a sample report" hidden>
+          <button aria-controls="quotes" aria-pressed="true">Estimates</button>
+          <button aria-controls="jobs" aria-pressed="false">Jobs</button>
+          <button aria-controls="website" aria-pressed="false">Website</button>
+        </div>
+        <script src="/reports.js"></script>
       </div>
     </section>
-    <section class="section"><div class="wrap measure-row"><div><span class="eyebrow">The boring math</span><h2 class="section-title">Five checks beat fifty tabs.</h2></div><div><p>Most founders already use AI. The waste is not the chat window. The waste is copying context back in, hunting for the right file, and remembering which boring thing needed a look this morning.</p><p class="aside">We did not set out to make another dashboard. We set out to make the dashboard look back.</p></div></div></section>
-    <section class="section"><div class="wrap"><span class="eyebrow">How it works</span><div class="grid-3">
-      <article class="plate"><span class="corner tl">fig 01</span><span class="corner tr">audit</span><div class="plate-body"><h3>Map the work.</h3><p>We list what you pay for, what you actually open, and which follow-up loops quietly leak hours.</p></div></article>
-      <article class="plate"><span class="corner tl">fig 02</span><span class="corner tr">build</span><div class="plate-body"><h3>Install the cockpit.</h3><p>You get a private chat, a local memory folder, a small dashboard, and the first five checks wired to your business.</p></div></article>
-      <article class="plate"><span class="corner tl">fig 03</span><span class="corner tr">watch</span><div class="plate-body"><h3>Let it run.</h3><p>The cockpit checks the dull stuff on schedule and texts you only when the answer needs judgment.</p></div></article>
-    </div></div></section>
-    <section class="section"><div class="wrap measure-row"><div><span class="eyebrow">What it replaces</span><h2 class="section-title">A little rack of daily machines.</h2></div><ul class="flat-list"><li><h4>Morning brief</h4><p>What matters today, what is stuck, and what decision would clear the board.</p></li><li><h4>Open-loop tracker</h4><p>Who owes what, when, and the next plain move.</p></li><li><h4>Website monitor</h4><p>Broken pages, forms, uptime, and visible regressions.</p></li><li><h4>Weekly review</h4><p>What shipped, what failed, what changed, and what to try next.</p></li></ul></div></section>
-    <section class="section" id="brain"><div class="wrap measure-row"><div><span class="eyebrow">The brain</span><h2 class="section-title">Memory that survives Tuesday.</h2></div><div><p>Every cockpit includes a private business brain. It reads the files you point it at, remembers the decisions you made, and gives tomorrow's check the context from yesterday.</p><p>It is not ChatGPT with extra steps. ChatGPT forgets you between sessions. This does not.</p><div class="cta-row"><a class="btn btn-primary" href="/ai-ops-cockpit.html">Read the cockpit page</a></div></div></div></section>
-    <section class="section"><div class="wrap"><span class="eyebrow">Pilot pricing</span><div class="grid-2"><article class="plate dark"><span class="corner tl">pilot 01</span><span class="corner tr">founder</span><div class="plate-body"><h3>Founder AI Ops Pilot</h3><p><span class="mono-num">$500</span> setup, then <span class="mono-num">$99</span> a month.</p></div></article><article class="plate steel"><span class="corner tl">pilot 02</span><span class="corner tr">operator</span><div class="plate-body"><h3>Operator AI Ops Pilot</h3><p><span class="mono-num">$1,500</span> setup, then <span class="mono-num">$199</span> a month.</p></div></article></div></div></section>
-    <section class="section"><div class="wrap"><h2>Start with one boring thing.</h2><p>Tell us the thing you keep checking by hand. We will tell you if a cockpit makes sense. If it does not, we will say so.</p><div class="cta-row"><a class="btn btn-primary" href="mailto:hello@anvilshare.com?subject=Anvilshare%20pilot">Email hello@anvilshare.com</a></div></div></section>
+    <section class="split" id="brain">
+      <div><div class="label">Setup</div><h2>Start with a report you already use.</h2></div>
+      <div>
+        <p>On a 15-minute call, walk Simon through one recurring task. For example, how long should an estimate sit before a salesperson follows up?</p>
+        <p>Agree on the data source and the rules first. Your pilot includes a private chat, a folder for business records, a dashboard and five scheduled checks. Your team decides when to contact a customer.</p>
+        <div class="actions"><a href="https://groundlayer.co/request/?source=anvilshare&amp;service=pilot">Request a call with Simon →</a></div>
+      </div>
+    </section>
+    <section class="split">
+      <div><div class="label">For Kansas City contractors</div><h2>Looking for new projects?</h2></div>
+      <div>
+        <p>PermitRadar emails commercial building permits by trade and location. Try it for 14 days before deciding whether the local coverage is worth $199 per month.</p>
+        <div class="actions"><a href="/permits.html">See a sample permit alert →</a></div>
+      </div>
+    </section>
   </main>
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="col">
-        <p>Anvilshare is a DBA of Groundlayer LLC, Kansas City Missouri.</p>
-        <p><a href="mailto:hello@anvilshare.com">hello@anvilshare.com</a></p>
-      </div>
-      <div class="col">
-        <a href="/privacy.html">Privacy</a><br>
-        <a href="/terms.html">Terms</a>
-      </div>
-      <div class="footer-fig">
-        <span>fig footer</span>
-        <span>MMXXVI</span>
-      </div>
-    </div>
+  <footer>
+    <div>Anvilshare is a brand of <a href="https://groundlayer.co/">Groundlayer LLC</a> in Kansas City.</div>
+    <a href="mailto:hello@anvilshare.com">hello@anvilshare.com</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
   </footer>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Anvilshare","url":"https://anvilshare.ai","email":"hello@anvilshare.com","parentOrganization":{"@type":"Organization","name":"Groundlayer LLC"}}</script>
 </body>
 </html>
